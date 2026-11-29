@@ -62,10 +62,10 @@
       "all": 83
     },
     "helpful_issues": 20,
-    "comments": 205,
+    "comments": 206,
     "helpful_comments": 3,
     "reactions": 196,
-    "score": 593
+    "score": 594
   },
   {
     "username": "9romise",
@@ -143,14 +143,14 @@
       "docs": 3,
       "chore": 9,
       "feat": 20,
-      "fix": 16,
-      "all": 48
+      "fix": 17,
+      "all": 49
     },
     "helpful_issues": 11,
     "comments": 168,
     "helpful_comments": 3,
     "reactions": 173,
-    "score": 415
+    "score": 420
   },
   {
     "username": "wojtekmaj",
@@ -2142,6 +2142,23 @@
     "score": 19
   },
   {
+    "username": "outslept",
+    "githubId": "135520429",
+    "issues": 2,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 1,
+      "all": 2
+    },
+    "helpful_issues": 1,
+    "comments": 2,
+    "helpful_comments": 0,
+    "reactions": 5,
+    "score": 19
+  },
+  {
     "username": "WilhelmBerggren",
     "githubId": "20476041",
     "issues": 1,
@@ -3550,23 +3567,6 @@
     "comments": 4,
     "helpful_comments": 0,
     "reactions": 7,
-    "score": 10
-  },
-  {
-    "username": "outslept",
-    "githubId": "135520429",
-    "issues": 2,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 1,
-      "fix": 0,
-      "all": 1
-    },
-    "helpful_issues": 0,
-    "comments": 2,
-    "helpful_comments": 0,
-    "reactions": 4,
     "score": 10
   },
   {
@@ -9794,6 +9794,23 @@
   {
     "username": "aniruddhaadak80",
     "githubId": "127435065",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "bryanlundberg",
+    "githubId": "119996547",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
