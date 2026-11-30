@@ -5,16 +5,16 @@
     "issues": 33,
     "merged_pull_requests": {
       "docs": 2,
-      "chore": 34,
-      "feat": 43,
-      "fix": 43,
-      "all": 122
+      "chore": 35,
+      "feat": 44,
+      "fix": 46,
+      "all": 127
     },
     "helpful_issues": 23,
     "comments": 405,
     "helpful_comments": 7,
-    "reactions": 425,
-    "score": 987
+    "reactions": 427,
+    "score": 1012
   },
   {
     "username": "graphieros",
@@ -57,15 +57,15 @@
     "merged_pull_requests": {
       "docs": 3,
       "chore": 35,
-      "feat": 19,
-      "fix": 26,
-      "all": 83
+      "feat": 20,
+      "fix": 27,
+      "all": 85
     },
     "helpful_issues": 20,
     "comments": 206,
     "helpful_comments": 3,
-    "reactions": 196,
-    "score": 594
+    "reactions": 197,
+    "score": 606
   },
   {
     "username": "9romise",
@@ -5695,6 +5695,23 @@
     "score": 5
   },
   {
+    "username": "bryanlundberg",
+    "githubId": "119996547",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 1,
+      "all": 1
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 5
+  },
+  {
     "username": "cephalization",
     "githubId": "8948924",
     "issues": 1,
@@ -6285,6 +6302,23 @@
     },
     "helpful_issues": 1,
     "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 5
+  },
+  {
+    "username": "Rexogamer",
+    "githubId": "42586271",
+    "issues": 2,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 1,
+    "comments": 0,
     "helpful_comments": 0,
     "reactions": 0,
     "score": 5
@@ -7883,23 +7917,6 @@
     },
     "helpful_issues": 0,
     "comments": 1,
-    "helpful_comments": 0,
-    "reactions": 0,
-    "score": 2
-  },
-  {
-    "username": "Rexogamer",
-    "githubId": "42586271",
-    "issues": 2,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 0,
     "helpful_comments": 0,
     "reactions": 0,
     "score": 2
@@ -9794,23 +9811,6 @@
   {
     "username": "aniruddhaadak80",
     "githubId": "127435065",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 0,
-    "helpful_comments": 0,
-    "reactions": 0,
-    "score": 0
-  },
-  {
-    "username": "bryanlundberg",
-    "githubId": "119996547",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
