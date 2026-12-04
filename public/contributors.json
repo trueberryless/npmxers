@@ -147,10 +147,10 @@
       "all": 49
     },
     "helpful_issues": 11,
-    "comments": 168,
+    "comments": 169,
     "helpful_comments": 3,
-    "reactions": 173,
-    "score": 420
+    "reactions": 175,
+    "score": 421
   },
   {
     "username": "wojtekmaj",
@@ -2006,6 +2006,23 @@
     "score": 20
   },
   {
+    "username": "outslept",
+    "githubId": "135520429",
+    "issues": 2,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 1,
+      "all": 2
+    },
+    "helpful_issues": 1,
+    "comments": 4,
+    "helpful_comments": 0,
+    "reactions": 6,
+    "score": 20
+  },
+  {
     "username": "sapphi-red",
     "githubId": "49056869",
     "issues": 4,
@@ -2139,23 +2156,6 @@
     "comments": 6,
     "helpful_comments": 0,
     "reactions": 3,
-    "score": 19
-  },
-  {
-    "username": "outslept",
-    "githubId": "135520429",
-    "issues": 2,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 1,
-      "fix": 1,
-      "all": 2
-    },
-    "helpful_issues": 1,
-    "comments": 2,
-    "helpful_comments": 0,
-    "reactions": 5,
     "score": 19
   },
   {
@@ -9073,6 +9073,23 @@
     },
     "helpful_issues": 0,
     "comments": 2,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 1
+  },
+  {
+    "username": "mdong1909",
+    "githubId": "220303712",
+    "issues": 1,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
     "helpful_comments": 0,
     "reactions": 0,
     "score": 1
