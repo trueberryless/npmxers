@@ -2019,7 +2019,7 @@
     "helpful_issues": 1,
     "comments": 4,
     "helpful_comments": 0,
-    "reactions": 6,
+    "reactions": 7,
     "score": 20
   },
   {
@@ -9845,6 +9845,23 @@
   {
     "username": "bytaesu",
     "githubId": "166604494",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "cevdetch",
+    "githubId": "76725496",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
