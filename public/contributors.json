@@ -200,7 +200,7 @@
     "helpful_issues": 8,
     "comments": 394,
     "helpful_comments": 5,
-    "reactions": 160,
+    "reactions": 161,
     "score": 310
   },
   {
@@ -5827,7 +5827,7 @@
     "helpful_issues": 1,
     "comments": 1,
     "helpful_comments": 0,
-    "reactions": 1,
+    "reactions": 2,
     "score": 5
   },
   {
@@ -8755,6 +8755,23 @@
     "score": 1
   },
   {
+    "username": "harshkumarse92-ship-it",
+    "githubId": "365101485",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 1
+  },
+  {
     "username": "Hui-Hwoo",
     "githubId": "105327492",
     "issues": 0,
@@ -10268,6 +10285,23 @@
     "score": 0
   },
   {
+    "username": "NginxL",
+    "githubId": "8777777",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
     "username": "officialasishkumar",
     "githubId": "87874775",
     "issues": 0,
@@ -10321,6 +10355,23 @@
   {
     "username": "Seyamalam",
     "githubId": "126227356",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "shreesh001",
+    "githubId": "163734380",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
