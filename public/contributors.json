@@ -716,7 +716,7 @@
   {
     "username": "lorypelli",
     "githubId": "87276663",
-    "issues": 20,
+    "issues": 21,
     "merged_pull_requests": {
       "docs": 0,
       "chore": 1,
@@ -728,7 +728,7 @@
     "comments": 18,
     "helpful_comments": 0,
     "reactions": 6,
-    "score": 69
+    "score": 70
   },
   {
     "username": "okineadev",
@@ -10287,6 +10287,23 @@
   {
     "username": "NginxL",
     "githubId": "8777777",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "novruzoff",
+    "githubId": "95917545",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
