@@ -1955,6 +1955,23 @@
     "score": 20
   },
   {
+    "username": "BANOnotIT",
+    "githubId": "11363215",
+    "issues": 4,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 1,
+      "all": 1
+    },
+    "helpful_issues": 3,
+    "comments": 4,
+    "helpful_comments": 0,
+    "reactions": 2,
+    "score": 20
+  },
+  {
     "username": "julien-deramond",
     "githubId": "17381666",
     "issues": 0,
@@ -2326,23 +2343,6 @@
     "comments": 0,
     "helpful_comments": 0,
     "reactions": 1,
-    "score": 15
-  },
-  {
-    "username": "BANOnotIT",
-    "githubId": "11363215",
-    "issues": 4,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 3,
-    "comments": 4,
-    "helpful_comments": 0,
-    "reactions": 2,
     "score": 15
   },
   {
@@ -3581,7 +3581,7 @@
       "all": 1
     },
     "helpful_issues": 1,
-    "comments": 1,
+    "comments": 2,
     "helpful_comments": 0,
     "reactions": 1,
     "score": 10
