@@ -11,10 +11,10 @@
       "all": 131
     },
     "helpful_issues": 23,
-    "comments": 405,
-    "helpful_comments": 7,
-    "reactions": 428,
-    "score": 1036
+    "comments": 406,
+    "helpful_comments": 8,
+    "reactions": 431,
+    "score": 1039
   },
   {
     "username": "graphieros",
@@ -7735,6 +7735,23 @@
     "score": 2
   },
   {
+    "username": "harshkumarse92-ship-it",
+    "githubId": "365101485",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 3,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 2
+  },
+  {
     "username": "j4k0xb",
     "githubId": "55899582",
     "issues": 1,
@@ -8740,23 +8757,6 @@
   {
     "username": "haoqunjiang",
     "githubId": "3277634",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 2,
-    "helpful_comments": 0,
-    "reactions": 0,
-    "score": 1
-  },
-  {
-    "username": "harshkumarse92-ship-it",
-    "githubId": "365101485",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
