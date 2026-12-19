@@ -92,14 +92,14 @@
       "docs": 1,
       "chore": 15,
       "feat": 9,
-      "fix": 22,
-      "all": 47
+      "fix": 23,
+      "all": 48
     },
     "helpful_issues": 35,
-    "comments": 315,
+    "comments": 319,
     "helpful_comments": 2,
     "reactions": 143,
-    "score": 547
+    "score": 554
   },
   {
     "username": "userquin",
@@ -204,6 +204,23 @@
     "score": 310
   },
   {
+    "username": "btea",
+    "githubId": "24516654",
+    "issues": 1,
+    "merged_pull_requests": {
+      "docs": 5,
+      "chore": 8,
+      "feat": 21,
+      "fix": 16,
+      "all": 50
+    },
+    "helpful_issues": 1,
+    "comments": 57,
+    "helpful_comments": 1,
+    "reactions": 39,
+    "score": 309
+  },
+  {
     "username": "43081j",
     "githubId": "5677153",
     "issues": 10,
@@ -219,23 +236,6 @@
     "helpful_comments": 7,
     "reactions": 153,
     "score": 308
-  },
-  {
-    "username": "btea",
-    "githubId": "24516654",
-    "issues": 1,
-    "merged_pull_requests": {
-      "docs": 5,
-      "chore": 8,
-      "feat": 21,
-      "fix": 14,
-      "all": 48
-    },
-    "helpful_issues": 1,
-    "comments": 57,
-    "helpful_comments": 1,
-    "reactions": 39,
-    "score": 299
   },
   {
     "username": "RYGRIT",
@@ -1679,7 +1679,7 @@
     "helpful_issues": 1,
     "comments": 5,
     "helpful_comments": 0,
-    "reactions": 7,
+    "reactions": 8,
     "score": 25
   },
   {
@@ -1968,7 +1968,7 @@
     "helpful_issues": 3,
     "comments": 4,
     "helpful_comments": 0,
-    "reactions": 2,
+    "reactions": 3,
     "score": 20
   },
   {
@@ -2275,6 +2275,23 @@
     "comments": 1,
     "helpful_comments": 0,
     "reactions": 4,
+    "score": 18
+  },
+  {
+    "username": "whoisanku",
+    "githubId": "85058931",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 2,
+      "all": 3
+    },
+    "helpful_issues": 0,
+    "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 2,
     "score": 18
   },
   {
@@ -2856,23 +2873,6 @@
     "score": 13
   },
   {
-    "username": "whoisanku",
-    "githubId": "85058931",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 1,
-      "fix": 1,
-      "all": 2
-    },
-    "helpful_issues": 0,
-    "comments": 1,
-    "helpful_comments": 0,
-    "reactions": 2,
-    "score": 13
-  },
-  {
     "username": "colinscz",
     "githubId": "19342760",
     "issues": 0,
@@ -3123,6 +3123,23 @@
     },
     "helpful_issues": 1,
     "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 11
+  },
+  {
+    "username": "erikpr1994",
+    "githubId": "6299331",
+    "issues": 1,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 0,
+      "all": 1
+    },
+    "helpful_issues": 1,
+    "comments": 0,
     "helpful_comments": 0,
     "reactions": 0,
     "score": 11
@@ -3992,6 +4009,23 @@
     "comments": 2,
     "helpful_comments": 0,
     "reactions": 2,
+    "score": 8
+  },
+  {
+    "username": "AmirSa12",
+    "githubId": "63424665",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 0,
+      "all": 1
+    },
+    "helpful_issues": 0,
+    "comments": 2,
+    "helpful_comments": 0,
+    "reactions": 3,
     "score": 8
   },
   {
@@ -8143,23 +8177,6 @@
     "score": 1
   },
   {
-    "username": "AmirSa12",
-    "githubId": "63424665",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 2,
-    "helpful_comments": 0,
-    "reactions": 3,
-    "score": 1
-  },
-  {
     "username": "andrewbranch",
     "githubId": "3277153",
     "issues": 0,
@@ -8512,23 +8529,6 @@
     },
     "helpful_issues": 0,
     "comments": 1,
-    "helpful_comments": 0,
-    "reactions": 0,
-    "score": 1
-  },
-  {
-    "username": "erikpr1994",
-    "githubId": "6299331",
-    "issues": 1,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 0,
     "helpful_comments": 0,
     "reactions": 0,
     "score": 1
@@ -9860,6 +9860,23 @@
     "score": 1
   },
   {
+    "username": "yatish-code26",
+    "githubId": "234215578",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 1
+  },
+  {
     "username": "ahsansheikh94",
     "githubId": "60807660",
     "issues": 0,
@@ -9913,6 +9930,23 @@
   {
     "username": "aniruddhaadak80",
     "githubId": "127435065",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "BalderSKY",
+    "githubId": "176767717",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
