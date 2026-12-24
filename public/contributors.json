@@ -11,9 +11,9 @@
       "all": 133
     },
     "helpful_issues": 23,
-    "comments": 408,
+    "comments": 409,
     "helpful_comments": 8,
-    "reactions": 445,
+    "reactions": 446,
     "score": 1052
   },
   {
@@ -58,14 +58,14 @@
       "docs": 3,
       "chore": 35,
       "feat": 21,
-      "fix": 29,
-      "all": 88
+      "fix": 30,
+      "all": 89
     },
     "helpful_issues": 21,
     "comments": 211,
     "helpful_comments": 3,
     "reactions": 204,
-    "score": 629
+    "score": 634
   },
   {
     "username": "gameroman",
@@ -75,14 +75,14 @@
       "docs": 1,
       "chore": 17,
       "feat": 9,
-      "fix": 25,
-      "all": 52
+      "fix": 28,
+      "all": 55
     },
     "helpful_issues": 35,
-    "comments": 374,
+    "comments": 375,
     "helpful_comments": 2,
-    "reactions": 150,
-    "score": 599
+    "reactions": 151,
+    "score": 615
   },
   {
     "username": "9romise",
@@ -107,16 +107,16 @@
     "issues": 5,
     "merged_pull_requests": {
       "docs": 0,
-      "chore": 14,
+      "chore": 15,
       "feat": 53,
       "fix": 9,
-      "all": 76
+      "all": 77
     },
     "helpful_issues": 3,
-    "comments": 97,
+    "comments": 98,
     "helpful_comments": 1,
     "reactions": 43,
-    "score": 527
+    "score": 530
   },
   {
     "username": "MatteoGabriele",
@@ -147,10 +147,10 @@
       "all": 52
     },
     "helpful_issues": 12,
-    "comments": 172,
+    "comments": 173,
     "helpful_comments": 3,
-    "reactions": 182,
-    "score": 441
+    "reactions": 183,
+    "score": 442
   },
   {
     "username": "shuuji3",
@@ -181,9 +181,9 @@
       "all": 49
     },
     "helpful_issues": 24,
-    "comments": 58,
+    "comments": 59,
     "helpful_comments": 0,
-    "reactions": 76,
+    "reactions": 77,
     "score": 362
   },
   {
@@ -455,7 +455,7 @@
     "helpful_issues": 13,
     "comments": 91,
     "helpful_comments": 2,
-    "reactions": 67,
+    "reactions": 69,
     "score": 134
   },
   {
@@ -918,6 +918,23 @@
     "score": 54
   },
   {
+    "username": "ljharb",
+    "githubId": "45469",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 4,
+      "feat": 2,
+      "fix": 4,
+      "all": 10
+    },
+    "helpful_issues": 0,
+    "comments": 9,
+    "helpful_comments": 0,
+    "reactions": 2,
+    "score": 51
+  },
+  {
     "username": "2u841r",
     "githubId": "77893877",
     "issues": 5,
@@ -932,23 +949,6 @@
     "comments": 6,
     "helpful_comments": 0,
     "reactions": 5,
-    "score": 50
-  },
-  {
-    "username": "ljharb",
-    "githubId": "45469",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 4,
-      "feat": 2,
-      "fix": 4,
-      "all": 10
-    },
-    "helpful_issues": 0,
-    "comments": 7,
-    "helpful_comments": 0,
-    "reactions": 2,
     "score": 50
   },
   {
@@ -7480,6 +7480,23 @@
     "score": 4
   },
   {
+    "username": "Sidnioulz",
+    "githubId": "5108577",
+    "issues": 1,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 1,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 2,
+    "score": 4
+  },
+  {
     "username": "techwithanirudh",
     "githubId": "70373803",
     "issues": 0,
@@ -8145,6 +8162,23 @@
   {
     "username": "NyllRE",
     "githubId": "52743522",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 3,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 2
+  },
+  {
+    "username": "phaux",
+    "githubId": "1270987",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
@@ -9486,23 +9520,6 @@
     "score": 1
   },
   {
-    "username": "phaux",
-    "githubId": "1270987",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 2,
-    "helpful_comments": 0,
-    "reactions": 0,
-    "score": 1
-  },
-  {
     "username": "PranayAkuthota",
     "githubId": "183362250",
     "issues": 0,
@@ -9670,23 +9687,6 @@
     "comments": 1,
     "helpful_comments": 0,
     "reactions": 0,
-    "score": 1
-  },
-  {
-    "username": "Sidnioulz",
-    "githubId": "5108577",
-    "issues": 1,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 0,
-    "helpful_comments": 0,
-    "reactions": 2,
     "score": 1
   },
   {
