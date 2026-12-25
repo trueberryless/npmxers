@@ -748,6 +748,23 @@
     "score": 69
   },
   {
+    "username": "outslept",
+    "githubId": "135520429",
+    "issues": 2,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 1,
+      "fix": 10,
+      "all": 11
+    },
+    "helpful_issues": 1,
+    "comments": 9,
+    "helpful_comments": 0,
+    "reactions": 11,
+    "score": 68
+  },
+  {
     "username": "sybers",
     "githubId": "15731884",
     "issues": 2,
@@ -814,23 +831,6 @@
     "helpful_comments": 0,
     "reactions": 3,
     "score": 64
-  },
-  {
-    "username": "outslept",
-    "githubId": "135520429",
-    "issues": 2,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 1,
-      "fix": 9,
-      "all": 10
-    },
-    "helpful_issues": 1,
-    "comments": 9,
-    "helpful_comments": 0,
-    "reactions": 11,
-    "score": 63
   },
   {
     "username": "jellydeck",
@@ -8653,6 +8653,23 @@
     "score": 1
   },
   {
+    "username": "ColumbusLabs",
+    "githubId": "287001685",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 1,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 1
+  },
+  {
     "username": "Dafnik",
     "githubId": "16242839",
     "issues": 0,
@@ -10095,23 +10112,6 @@
     "comments": 0,
     "helpful_comments": 0,
     "reactions": 1,
-    "score": 0
-  },
-  {
-    "username": "ColumbusLabs",
-    "githubId": "287001685",
-    "issues": 0,
-    "merged_pull_requests": {
-      "docs": 0,
-      "chore": 0,
-      "feat": 0,
-      "fix": 0,
-      "all": 0
-    },
-    "helpful_issues": 0,
-    "comments": 0,
-    "helpful_comments": 0,
-    "reactions": 0,
     "score": 0
   },
   {
