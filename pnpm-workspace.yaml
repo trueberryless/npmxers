@@ -6,11 +6,11 @@ allowBuilds:
   sharp: true
   unrs-resolver: false
   vue-demi: false
-minimumReleaseAgeExclude:
-  - '@vitest/coverage-v8@5.0.3'
-  - '@vitest/mocker@5.0.3'
-  - '@vitest/spy@5.0.3'
-  - knip@6.39.0
-  - vitest@5.0.3
 overrides:
   config-chain>ini: 4.1.1
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200
+# Releases have no provenance after 1.5.2, so `no-downgrade` flags every recent version.
+trustPolicyExclude:
+  - '@netlify/serverless-functions-api'
