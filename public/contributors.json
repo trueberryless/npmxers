@@ -23,15 +23,15 @@
     "merged_pull_requests": {
       "docs": 0,
       "chore": 26,
-      "feat": 35,
+      "feat": 36,
       "fix": 60,
-      "all": 121
+      "all": 122
     },
     "helpful_issues": 44,
     "comments": 259,
     "helpful_comments": 4,
     "reactions": 261,
-    "score": 970
+    "score": 977
   },
   {
     "username": "alexdln",
@@ -5572,7 +5572,7 @@
     "helpful_issues": 1,
     "comments": 0,
     "helpful_comments": 0,
-    "reactions": 1,
+    "reactions": 2,
     "score": 6
   },
   {
@@ -10032,6 +10032,23 @@
   {
     "username": "Ai-chan-0411",
     "githubId": "275152799",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "alanchan-io",
+    "githubId": "296804560",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
