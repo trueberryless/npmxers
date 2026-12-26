@@ -57,10 +57,11 @@ test.describe('profile page', () => {
   })
 
   test('shows the contributor and the score', async ({ page }) => {
+    const score = Intl.NumberFormat('en-GB').format(first?.score ?? 0)
     await page.goto(`/${first?.username}`)
 
     await expect(page).toHaveTitle(`${first?.username} is an npmxer`)
-    await expect(page.getByText(String(first?.score)).first()).toBeVisible()
+    await expect(page.getByText(score).first()).toBeVisible()
   })
 
   test('finds contributors regardless of the case', async ({ page }) => {
