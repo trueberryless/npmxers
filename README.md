@@ -8,7 +8,7 @@ https://npmx.dev
 
 ## Setup
 
-Install the dependencies with [pnpm](https://pnpm.js.org/en/):
+Install the dependencies with [pnpm](https://pnpm.io/):
 
 ```bash
 pnpm install
