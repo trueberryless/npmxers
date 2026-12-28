@@ -79,10 +79,10 @@
       "all": 55
     },
     "helpful_issues": 35,
-    "comments": 376,
+    "comments": 377,
     "helpful_comments": 2,
     "reactions": 151,
-    "score": 615
+    "score": 616
   },
   {
     "username": "9romise",
@@ -8653,6 +8653,23 @@
     "score": 1
   },
   {
+    "username": "CNSeniorious000",
+    "githubId": "74518716",
+    "issues": 1,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 1
+  },
+  {
     "username": "ColumbusLabs",
     "githubId": "287001685",
     "issues": 0,
@@ -10270,6 +10287,23 @@
   {
     "username": "janewas",
     "githubId": "279255164",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "JetProc",
+    "githubId": "46674347",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
