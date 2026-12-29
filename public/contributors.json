@@ -5,16 +5,16 @@
     "issues": 33,
     "merged_pull_requests": {
       "docs": 2,
-      "chore": 36,
+      "chore": 37,
       "feat": 47,
       "fix": 48,
-      "all": 133
+      "all": 134
     },
     "helpful_issues": 23,
     "comments": 409,
     "helpful_comments": 8,
     "reactions": 446,
-    "score": 1052
+    "score": 1055
   },
   {
     "username": "graphieros",
@@ -3804,7 +3804,7 @@
     "helpful_issues": 2,
     "comments": 1,
     "helpful_comments": 0,
-    "reactions": 4,
+    "reactions": 5,
     "score": 9
   },
   {
@@ -10491,6 +10491,23 @@
   {
     "username": "NginxL",
     "githubId": "8777777",
+    "issues": 0,
+    "merged_pull_requests": {
+      "docs": 0,
+      "chore": 0,
+      "feat": 0,
+      "fix": 0,
+      "all": 0
+    },
+    "helpful_issues": 0,
+    "comments": 0,
+    "helpful_comments": 0,
+    "reactions": 0,
+    "score": 0
+  },
+  {
+    "username": "nureinhuhn",
+    "githubId": "172931821",
     "issues": 0,
     "merged_pull_requests": {
       "docs": 0,
