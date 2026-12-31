@@ -272,11 +272,7 @@ const saveContributors = async (data: ContributorRecord[]) => {
 
 const main = async () => {
   for (const org of ORGS) {
-    try {
-      await collectOrganization(org)
-    } catch (error) {
-      console.error(`Failed to collect data for ${org}:`, error)
-    }
+    await collectOrganization(org)
   }
 
   const data = buildContributorRecords()
